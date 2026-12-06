@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Offene, selbst gehostete Werkzeuge für Veranstaltungen, Fotoalben und lokale Netzwerke.">
+  <meta name="theme-color" content="#173c34">
+  <title>ThomS263 · Self-hosted Apps</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Zum Inhalt springen</a>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Startseite">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <span>ThomS263</span>
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#projekte">Projekte</a>
+      <a href="#prinzipien">Prinzipien</a>
+      <a href="#start">Loslegen</a>
+    </nav>
+    <button id="language" class="language" type="button" aria-label="Switch to English">EN</button>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow" data-de="OPEN SOURCE · SELF-HOSTED" data-en="OPEN SOURCE · SELF-HOSTED">OPEN SOURCE · SELF-HOSTED</p>
+        <h1 data-de="Digitale Werkzeuge, die bei dir bleiben." data-en="Digital tools that stay with you.">Digitale Werkzeuge, die bei dir bleiben.</h1>
+        <p class="lead" data-de="Fotos sammeln, Veranstaltungen organisieren und alles auf dem eigenen Server betreiben – ohne verpflichtende Cloud und ohne Werbetracking." data-en="Collect photos, organize events and run everything on your own server — without a mandatory cloud or advertising trackers.">Fotos sammeln, Veranstaltungen organisieren und alles auf dem eigenen Server betreiben – ohne verpflichtende Cloud und ohne Werbetracking.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projekte" data-de="Projekte entdecken" data-en="Explore projects">Projekte entdecken</a>
+          <a class="button secondary" href="https://github.com/ThomS263" rel="me">GitHub</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Projektübersicht">
+        <div class="orbit orbit-a"><img src="https://raw.githubusercontent.com/ThomS263/foto-upload/main/foto_upload/static/icon-192.png" alt="Foto-Upload"></div>
+        <div class="orbit orbit-b"><img src="https://raw.githubusercontent.com/ThomS263/event-preisliste/main/Apps/EventPreisliste/icon.png" alt="Event-Preisliste"></div>
+        <div class="hub"><span data-de="DEIN SERVER" data-en="YOUR SERVER">DEIN SERVER</span><strong>CasaOS<br>Docker<br>Home Assistant</strong></div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projekte">
+      <div class="section-heading">
+        <p class="eyebrow" data-de="DAS ÖKOSYSTEM" data-en="THE ECOSYSTEM">DAS ÖKOSYSTEM</p>
+        <h2 data-de="Ein Server. Mehrere Wege." data-en="One server. Multiple ways in.">Ein Server. Mehrere Wege.</h2>
+        <p data-de="Jedes Projekt funktioniert eigenständig. Zusammen bilden sie eine durchgängige Lösung für Gastgeber, Gäste und Smart Home." data-en="Each project works independently. Together they form a complete solution for hosts, guests and smart homes.">Jedes Projekt funktioniert eigenständig. Zusammen bilden sie eine durchgängige Lösung für Gastgeber, Gäste und Smart Home.</p>
+      </div>
+
+      <article class="project-card photo-card">
+        <div class="project-copy">
+          <div class="project-title">
+            <img src="https://raw.githubusercontent.com/ThomS263/foto-upload/main/foto_upload/static/icon-192.png" alt="">
+            <div><p class="tag">FOTO & VIDEO</p><h3>Foto-Upload</h3></div>
+          </div>
+          <p data-de="Private Alben für Feiern und Reisen. Gäste scannen einen QR-Code und laden Originale direkt auf deinen Server." data-en="Private albums for celebrations and trips. Guests scan a QR code and upload originals directly to your server.">Private Alben für Feiern und Reisen. Gäste scannen einen QR-Code und laden Originale direkt auf deinen Server.</p>
+          <ul>
+            <li data-de="Alben, Galerie und Gästelinks" data-en="Albums, gallery and guest links">Alben, Galerie und Gästelinks</li>
+            <li data-de="Unterbrochene Uploads fortsetzen" data-en="Resume interrupted uploads">Unterbrochene Uploads fortsetzen</li>
+            <li data-de="CasaOS, Docker und Home Assistant" data-en="CasaOS, Docker and Home Assistant">CasaOS, Docker und Home Assistant</li>
+          </ul>
+          <div class="links">
+            <a href="https://thoms263.github.io/foto-upload/" data-de="Live-Demo" data-en="Live demo">Live-Demo</a>
+            <a href="https://github.com/ThomS263/foto-upload">Repository</a>
+            <a href="https://github.com/ThomS263/foto-upload/wiki">Wiki</a>
+          </div>
+        </div>
+        <a class="preview" href="https://thoms263.github.io/foto-upload/" aria-label="Foto-Upload-Demo öffnen">
+          <img src="https://raw.githubusercontent.com/ThomS263/foto-upload/main/Apps/FotoUpload/screenshot-1.png" alt="Mobile Foto-Upload-Oberfläche" loading="lazy">
+        </a>
+        <p class="version" data-repo="foto-upload">Version 3.9.0</p>
+      </article>
+
+      <article class="project-card event-card">
+        <div class="project-copy">
+          <div class="project-title">
+            <img src="https://raw.githubusercontent.com/ThomS263/event-preisliste/main/Apps/EventPreisliste/icon.png" alt="">
+            <div><p class="tag">EVENT & MARKT</p><h3>Event-Preisliste</h3></div>
+          </div>
+          <p data-de="Mobile Preislisten, Stände, QR-Codes und interaktive Lagepläne für Märkte, Feste und Vereinsveranstaltungen." data-en="Mobile price lists, stalls, QR codes and interactive maps for markets, festivals and club events.">Mobile Preislisten, Stände, QR-Codes und interaktive Lagepläne für Märkte, Feste und Vereinsveranstaltungen.</p>
+          <ul>
+            <li data-de="Mehrere Events und Stände" data-en="Multiple events and stalls">Mehrere Events und Stände</li>
+            <li data-de="Zeitgesteuerte Angebote" data-en="Scheduled offers">Zeitgesteuerte Angebote</li>
+            <li data-de="Interaktiver Geländeplan" data-en="Interactive venue map">Interaktiver Geländeplan</li>
+          </ul>
+          <div class="links">
+            <a href="https://thoms263.github.io/event-preisliste/" data-de="Live-Demo" data-en="Live demo">Live-Demo</a>
+            <a href="https://github.com/ThomS263/event-preisliste">Repository</a>
+            <a href="https://github.com/ThomS263/event-preisliste/wiki">Wiki</a>
+          </div>
+        </div>
+        <a class="preview" href="https://thoms263.github.io/event-preisliste/" aria-label="Event-Preisliste-Demo öffnen">
+          <img src="https://raw.githubusercontent.com/ThomS263/event-preisliste/main/docs/screenshots/handy.png" alt="Event-Preisliste auf einem Handy" loading="lazy">
+        </a>
+        <p class="version" data-repo="event-preisliste">Version 1.1.0</p>
+      </article>
+    </section>
+
+    <section class="companions section" aria-labelledby="companions-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-de="BEGLEITER" data-en="COMPANIONS">BEGLEITER</p>
+        <h2 id="companions-title" data-de="Auf jedem Gerät zuhause." data-en="At home on every device.">Auf jedem Gerät zuhause.</h2>
+      </div>
+      <div class="companion-grid">
+        <a class="mini-card" href="https://github.com/ThomS263/foto-upload-android">
+          <span class="mini-icon">A</span><div><h3>Android</h3><p data-de="Native Begleit-App mit Teilen, Kamera und Hintergrund-Upload." data-en="Native companion app with sharing, camera and background uploads.">Native Begleit-App mit Teilen, Kamera und Hintergrund-Upload.</p></div><b data-repo="foto-upload-android">1.11.0</b>
+        </a>
+        <a class="mini-card" href="https://github.com/ThomS263/foto-upload-home-assistant">
+          <span class="mini-icon">HA</span><div><h3>Home Assistant</h3><p data-de="Sensoren, Add-on, Diagnose und Benachrichtigungs-Blueprints." data-en="Sensors, add-on, diagnostics and notification blueprints.">Sensoren, Add-on, Diagnose und Benachrichtigungs-Blueprints.</p></div><b data-repo="foto-upload-home-assistant">1.8.0</b>
+        </a>
+        <a class="mini-card" href="https://github.com/ThomS263/foto-upload-local">
+          <span class="mini-icon">K</span><div><h3>KDE Plasma</h3><p data-de="Lokaler Server am Laptop mit Desktop-App und Plasma-Widget." data-en="Local laptop server with a desktop app and Plasma widget.">Lokaler Server am Laptop mit Desktop-App und Plasma-Widget.</p></div><b data-repo="foto-upload-local">0.6.0</b>
+        </a>
+      </div>
+    </section>
+
+    <section class="principles section" id="prinzipien">
+      <div class="section-heading inverse">
+        <p class="eyebrow" data-de="WARUM SELF-HOSTED?" data-en="WHY SELF-HOSTED?">WARUM SELF-HOSTED?</p>
+        <h2 data-de="Kontrolle ist kein Zusatzpaket." data-en="Control is not an add-on.">Kontrolle ist kein Zusatzpaket.</h2>
+      </div>
+      <div class="principle-grid">
+        <div><span>01</span><h3 data-de="Deine Daten" data-en="Your data">Deine Daten</h3><p data-de="Fotos, Preise und Backups liegen auf deinem eigenen Speicher." data-en="Photos, prices and backups remain on your own storage.">Fotos, Preise und Backups liegen auf deinem eigenen Speicher.</p></div>
+        <div><span>02</span><h3 data-de="Offener Code" data-en="Open code">Offener Code</h3><p data-de="Quellcode, Releases und Sicherheitsprüfungen sind öffentlich einsehbar." data-en="Source, releases and security checks are publicly visible.">Quellcode, Releases und Sicherheitsprüfungen sind öffentlich einsehbar.</p></div>
+        <div><span>03</span><h3 data-de="Keine Werbetracker" data-en="No ad trackers">Keine Werbetracker</h3><p data-de="Die Anwendungen benötigen keine Werbenetzwerke oder Analyseplattformen." data-en="The applications do not require ad networks or analytics platforms.">Die Anwendungen benötigen keine Werbenetzwerke oder Analyseplattformen.</p></div>
+        <div><span>04</span><h3 data-de="Mehrere Plattformen" data-en="Multiple platforms">Mehrere Plattformen</h3><p data-de="Browser, Android, KDE Plasma, CasaOS und Home Assistant arbeiten zusammen." data-en="Browser, Android, KDE Plasma, CasaOS and Home Assistant work together.">Browser, Android, KDE Plasma, CasaOS und Home Assistant arbeiten zusammen.</p></div>
+      </div>
+    </section>
+
+    <section class="start section" id="start">
+      <div>
+        <p class="eyebrow" data-de="BEREIT?" data-en="READY?">BEREIT?</p>
+        <h2 data-de="In wenigen Minuten zum eigenen Server." data-en="Your own server in minutes.">In wenigen Minuten zum eigenen Server.</h2>
+        <p data-de="Starte mit der Live-Demo oder installiere ein fertiges Docker-Image auf CasaOS, Docker oder Home Assistant." data-en="Start with a live demo or install a ready-made Docker image on CasaOS, Docker or Home Assistant.">Starte mit der Live-Demo oder installiere ein fertiges Docker-Image auf CasaOS, Docker oder Home Assistant.</p>
+      </div>
+      <div class="start-actions">
+        <a class="button primary" href="https://github.com/ThomS263/foto-upload/wiki/Installation" data-de="Foto-Upload installieren" data-en="Install Foto-Upload">Foto-Upload installieren</a>
+        <a class="button secondary" href="https://github.com/ThomS263/event-preisliste/wiki/Installation-und-Aktualisierung" data-de="Event-Preisliste installieren" data-en="Install Event Price List">Event-Preisliste installieren</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> ThomS263 · Open Source</p>
+    <div><a href="https://github.com/ThomS263">GitHub</a><a href="https://github.com/ThomS263/foto-upload/security">Security</a></div>
+  </footer>
+</body>
+</html>
