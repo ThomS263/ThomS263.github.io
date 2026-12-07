@@ -1,0 +1,25 @@
+.trustbar {
+  max-width: 1180px;
+  margin: -2.5rem auto 4rem;
+  padding: 1.2rem 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.trustbar > div { display:flex; flex-direction:column; align-items:center; gap:.25rem; padding:1rem; background:#fff; text-align:center; }
+.trustbar strong { font-family:Georgia,serif; font-size:1.65rem; }
+.trustbar span { font-size:.82rem; color:#547068; }
+.install { background:linear-gradient(145deg,#eef8f3,#fff7e6); }
+.install-grid { max-width:1180px; margin:auto; display:grid; grid-template-columns:repeat(4,1fr); gap:1rem; }
+.install-grid a { min-height:190px; padding:1.5rem; display:flex; flex-direction:column; border:1px solid var(--line); border-radius:24px; background:#ffffffd9; text-decoration:none; box-shadow:0 12px 35px #173c340a; transition:.2s; }
+.install-grid a:hover { translate:0 -5px; border-color:#247861; box-shadow:var(--shadow); }
+.install-grid span { color:#247861; font-family:Georgia,serif; font-size:1.4rem; }
+.install-grid strong { margin:auto 0 .45rem; font-size:1.25rem; }
+.install-grid small { color:#547068; font-size:.92rem; line-height:1.4; }
+@media (max-width:900px) { .trustbar{margin:0 1.2rem 3rem;grid-template-columns:1fr 1fr}.install-grid{grid-template-columns:1fr 1fr} }
+@media (max-width:560px) { .trustbar{grid-template-columns:1fr 1fr;border-radius:18px;padding:.5rem}.trustbar>div{padding:.8rem .35rem}.install-grid{grid-template-columns:1fr}.install-grid a{min-height:145px} }

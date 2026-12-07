@@ -7,6 +7,7 @@
   <meta name="theme-color" content="#173c34">
   <title>ThomS263 · Self-hosted Apps</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="extras.css">
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -18,6 +19,7 @@
     </a>
     <nav aria-label="Hauptnavigation">
       <a href="#projekte">Projekte</a>
+      <a href="#installieren">Installieren</a>
       <a href="#prinzipien">Prinzipien</a>
       <a href="#start">Loslegen</a>
     </nav>
@@ -42,6 +44,13 @@
       </div>
     </section>
 
+    <section class="trustbar" aria-label="Projektstatus">
+      <div><strong>100 %</strong><span data-de="Open Source" data-en="Open source">Open Source</span></div>
+      <div><strong>0</strong><span data-de="Werbetracker" data-en="Ad trackers">Werbetracker</span></div>
+      <div><strong>4+</strong><span data-de="Plattformen" data-en="Platforms">Plattformen</span></div>
+      <div><strong>DE · EN</strong><span data-de="Oberflächen" data-en="Interfaces">Oberflächen</span></div>
+    </section>
+
     <section class="projects section" id="projekte">
       <div class="section-heading">
         <p class="eyebrow" data-de="DAS ÖKOSYSTEM" data-en="THE ECOSYSTEM">DAS ÖKOSYSTEM</p>
@@ -60,6 +69,7 @@
             <li data-de="Alben, Galerie und Gästelinks" data-en="Albums, gallery and guest links">Alben, Galerie und Gästelinks</li>
             <li data-de="Unterbrochene Uploads fortsetzen" data-en="Resume interrupted uploads">Unterbrochene Uploads fortsetzen</li>
             <li data-de="CasaOS, Docker und Home Assistant" data-en="CasaOS, Docker and Home Assistant">CasaOS, Docker und Home Assistant</li>
+            <li data-de="Optionale Cloud-Backups über rclone" data-en="Optional cloud backups via rclone">Optionale Cloud-Backups über rclone</li>
           </ul>
           <div class="links">
             <a href="https://thoms263.github.io/foto-upload/" data-de="Live-Demo" data-en="Live demo">Live-Demo</a>
@@ -70,7 +80,7 @@
         <a class="preview" href="https://thoms263.github.io/foto-upload/" aria-label="Foto-Upload-Demo öffnen">
           <img src="https://raw.githubusercontent.com/ThomS263/foto-upload/main/Apps/FotoUpload/screenshot-1.png" alt="Mobile Foto-Upload-Oberfläche" loading="lazy">
         </a>
-        <p class="version" data-repo="foto-upload">Version 4.0.1</p>
+        <p class="version" data-repo="foto-upload">Version 4.1.0</p>
       </article>
 
       <article class="project-card event-card">
@@ -96,6 +106,20 @@
         </a>
         <p class="version" data-repo="event-preisliste">Version 1.2.0</p>
       </article>
+    </section>
+
+    <section class="install section" id="installieren">
+      <div class="section-heading">
+        <p class="eyebrow" data-de="SCHNELL STARTEN" data-en="GET STARTED">SCHNELL STARTEN</p>
+        <h2 data-de="Wähle deine Plattform." data-en="Choose your platform.">Wähle deine Plattform.</h2>
+        <p data-de="Fertige Pakete, verständliche Anleitungen und automatische Updates – vom Heimserver bis zum Smartphone." data-en="Ready-to-use packages, clear guides and automatic updates — from home server to smartphone.">Fertige Pakete, verständliche Anleitungen und automatische Updates – vom Heimserver bis zum Smartphone.</p>
+      </div>
+      <div class="install-grid">
+        <a href="https://github.com/ThomS263/foto-upload/wiki/Installation"><span>01</span><strong>CasaOS & Docker</strong><small data-de="Server in wenigen Minuten starten" data-en="Start the server in minutes">Server in wenigen Minuten starten</small></a>
+        <a href="https://github.com/ThomS263/foto-upload-android/releases/latest"><span>02</span><strong>Android</strong><small data-de="Aktuelle signierte APK laden" data-en="Download the latest signed APK">Aktuelle signierte APK laden</small></a>
+        <a href="https://github.com/ThomS263/foto-upload-home-assistant"><span>03</span><strong>Home Assistant</strong><small data-de="Über HACS installieren" data-en="Install through HACS">Über HACS installieren</small></a>
+        <a href="https://github.com/ThomS263/foto-upload-local"><span>04</span><strong>KDE Plasma</strong><small data-de="Lokal am Laptop betreiben" data-en="Run locally on a laptop">Lokal am Laptop betreiben</small></a>
+      </div>
     </section>
 
     <section class="companions section" aria-labelledby="companions-title">
